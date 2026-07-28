@@ -4,7 +4,7 @@ An LLM-powered Retrieval-Augmented Generation (RAG) application that allows user
 
 ## 🚀 Live Demo
 
-🔗 https://your-render-url.onrender.com
+🔗 https://pdfragchatbot-kmofnba4eknjrt9lchctzr.streamlit.app/
 
 ## 📂 GitHub Repository
 
